@@ -4324,11 +4324,9 @@ this._menuFsBtn = this.add.image(33, 33, "GJ_WebSheet", _0x28fa5b ? "toggleFulls
       }
       const lvl = window.currentlevel;
       const levelId = lvl[2] || "level_1";
-      const requiredCoins = 0;
-      const collectedCoins = Number(window._totalsecretcoins) || 0;
-      const levellocked = requiredCoins > collectedCoins;
+      const levellocked = false;
       const levelDifficultyMap = {
-        "level_1": "diffIcon_06_btn_001",
+        "level_1": "diffIcon_10_btn_001",
         "level_2": "diffIcon_01_btn_001",
         "level_3": "diffIcon_02_btn_001",
         "level_4": "diffIcon_02_btn_001",
@@ -4350,8 +4348,8 @@ this._menuFsBtn = this.add.image(33, 33, "GJ_WebSheet", _0x28fa5b ? "toggleFulls
         "level_20": "diffIcon_01_btn_001",
         "level_21": "diffIcon_05_btn_001",
         "level_22": "diffIcon_05_btn_001",
-        "level_99": "diffIcon_10_btn_001",
-        "level_100": "diffIcon_10_btn_001",
+        "level_99": "diffIcon_1_btn_001",
+        "level_100": "diffIcon_1_btn_001",
         "level_137409445": "diffIcon_00_btn_001",
         "level_5703070": "diffIcon_07_btn_001",
         "level_137677336": "diffIcon_00_btn_001",
