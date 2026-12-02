@@ -4029,7 +4029,7 @@ this._menuFsBtn = this.add.image(33, 33, "GJ_WebSheet", _0x28fa5b ? "toggleFulls
     const levelCoinRequirements = {
       "level_14": 10,
       "level_18": 20,
-      "level_20": 30
+      "level_20": 999999999999999999999999999999999999
     };
     const getLevelCoinRequirement = (levelId) => levelCoinRequirements[levelId] || 0;
     const fadeIn = this.add.graphics().setScrollFactor(0).setDepth(200);
@@ -4263,7 +4263,9 @@ this._menuFsBtn = this.add.image(33, 33, "GJ_WebSheet", _0x28fa5b ? "toggleFulls
 
             const requiredCoins = getLevelCoinRequirement(window.currentlevel?.[2]);
             const collectedCoins = Number(window._totalsecretcoins) || 0;
+            let levellocked = false;
             if (requiredCoins > collectedCoins) {
+              let levellocked = true;
               return;
             }
 
@@ -4348,8 +4350,8 @@ this._menuFsBtn = this.add.image(33, 33, "GJ_WebSheet", _0x28fa5b ? "toggleFulls
         "level_20": "diffIcon_01_btn_001",
         "level_21": "diffIcon_05_btn_001",
         "level_22": "diffIcon_05_btn_001",
-        "level_99": "diffIcon_1_btn_001",
-        "level_100": "diffIcon_1_btn_001",
+        "level_99": "diffIcon_10_btn_001",
+        "level_100": "diffIcon_10_btn_001",
         "level_137409445": "diffIcon_00_btn_001",
         "level_5703070": "diffIcon_07_btn_001",
         "level_137677336": "diffIcon_00_btn_001",
