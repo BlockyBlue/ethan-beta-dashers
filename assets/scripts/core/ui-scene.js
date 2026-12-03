@@ -4263,6 +4263,7 @@ this._menuFsBtn = this.add.image(33, 33, "GJ_WebSheet", _0x28fa5b ? "toggleFulls
 
             const requiredCoins = getLevelCoinRequirement(window.currentlevel?.[2]);
             const collectedCoins = Number(window._totalsecretcoins) || 0;
+            const levellocked = requiredCoins > collectedCoins;
 
             this.input.enabled = false;
             this.tweens.killTweensOf(cardBounceContainer, "scale");
@@ -4321,7 +4322,6 @@ this._menuFsBtn = this.add.image(33, 33, "GJ_WebSheet", _0x28fa5b ? "toggleFulls
       }
       const lvl = window.currentlevel;
       const levelId = lvl[2] || "level_1";
-      const levellocked = requiredCoins > collectedCoins;
       const levelDifficultyMap = {
         "level_1": "diffIcon_10_btn_001",
         "level_2": "diffIcon_01_btn_001",
